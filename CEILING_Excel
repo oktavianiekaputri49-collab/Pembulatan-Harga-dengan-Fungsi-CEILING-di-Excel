@@ -1,0 +1,31 @@
+📊 Pembulatan Harga dengan Fungsi CEILING di Excel
+Deskripsi
+Proyek ini berfokus pada pembulatan harga menggunakan Microsoft Excel dengan fungsi CEILING untuk membulatkan nilai ke atas.
+
+Dataset
+Data terdiri dari:
+- Nama barang
+- Harga asli
+- Harga dibulatkan ke ratusan
+- Harga dibulatkan ke ribuan
+
+Tools & Fungsi yang Digunakan
+- Microsoft Excel
+- Fungsi CEILING
+- Format number (penambahan titik pada angka)
+
+Hasil
+- Harga berhasil dibulatkan ke atas
+- Pembulatan dilakukan ke ratusan dan ribuan
+- Data lebih rapi dan mudah dibaca
+
+Tujuan Proyek
+- Memahami penggunaan fungsi CEILING
+- Melatih pembulatan angka dalam Excel
+- Mengolah data harga secara lebih praktis
+
+Insight
+Fungsi CEILING membantu membulatkan angka ke atas sehingga cocok digunakan dalam penentuan harga atau estimasi biaya.
+
+Penutup
+Proyek ini merupakan latihan dasar dalam pengolahan data angka menggunakan fungsi pembulatan di Excel.
